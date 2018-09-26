@@ -12,14 +12,14 @@ Make it a part of the machine definition.
 Add an input/output condition to your [machine recipe](https://github.com/HellFirePvP/ModularMachinery/wiki/4.-Custom-Machines:-Machine-Recipes):
 ```
 {
-    "type": "mlenergy",
+    "type": "meklaser",
     "io-type": "input",
-    "mlenergy": 20000000
+    "energy": 20000000
 }
 ```
-type must be "mlenergy"
+type must be "meklaser"
 io-type MUST BE INPUT (OUTPUT FOR LASERS IS CURRENTLY NOT SUPPORTED)
-mlenergy is a double representing the amount of energy in mekanism joules that is needed for the recipe to start. In the above example, the recipe requires 20 MJ of energy to start crafting. The Mekanism Laser Acceptor currently stores 5 GJ of energy (If that is not enough make an issue) and only starts the recipe after the total amount of energy is apparent in the block. Right clicking on the block will send you a message stating how much energy is being stored. Input of this energy can only be done by using mekanism's lasers. (Amplifiers, Lasers, etc.)
+energy is a double representing the amount of energy in mekanism joules that is needed for the recipe to start. In the above example, the recipe requires 20 MJ of energy to start crafting. The Mekanism Laser Acceptor currently stores 5 GJ of energy (If that is not enough make an issue) and only starts the recipe after the total amount of energy is apparent in the block. Right clicking on the block will send you a message stating how much energy is being stored. Input of this energy can only be done by using mekanism's lasers. (Amplifiers, Lasers, etc.)
 
 # How to use an Ember Hatch
 
