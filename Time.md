@@ -4,9 +4,12 @@
 {
     "type": "daylight",
     "io-type": "input",
-    "start": 72000
+    "start": 72000,
+    "stop": 96000,
+    "modulo": 96000
 }
 ```
+This recipe would work repeating for 1 day (96000 - 72000 = 24000) after 3 days (72000 = 24000 * 3)
 ## Parameters
 * ### modulo : long (optional)
   The size of the time units to operate on, if a recipe should be recurring  
