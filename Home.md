@@ -112,23 +112,6 @@ io-type must be "input"
 biome can be a single number specifying the [ID](https://minecraft.gamepedia.com/Biome#Biome_IDs) of the biome, or an array of numbers specifying multiple IDs (as seen above)
 Once the biome is specified, the recipe will only start once the Biome detector block that is part of your machine is in a biome that is acceptable as shown in the recipe.
 
-# How to use Time Sensor
-Make it a part of the machine definition.
-Add an input/output condition to your [machine recipe](https://github.com/HellFirePvP/ModularMachinery/wiki/4.-Custom-Machines:-Machine-Recipes):
-```
-{
-    "type": "daylight",
-    "io-type": "input",
-    "daylight": [
-        12000,
-        0
-    ]
-}
-```
-type must be "daylight"  
-io-type must be "input"  
-daylight must be an array that has two numbers in it as show above. These numbers must be between 0-23999. The numbers represent what time of day the crafting needs to take place during. The above example means that the time of day during the minecraft world needs to be between 12000 (Time the sun sets) to 0 (time the sunrises) effectively making a recipe that can only occur at night.
-
 # How to use Weather Detector
 Make it a part of the machine definition.
 Add an input/output condition to your [machine recipe](https://github.com/HellFirePvP/ModularMachinery/wiki/4.-Custom-Machines:-Machine-Recipes):
