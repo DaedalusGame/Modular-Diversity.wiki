@@ -69,7 +69,7 @@ Must call addReservoirInput or addReservoirOutput first.
 `primer.addSnowWeatherRequirement()`  
 `primer.addStormWeatherRequirement()`  
 ### Biome
-`primer.addBiomeRequirement(int[] biomes)`  
+`primer.addBiomeRequirement(String[] biomes)`  
 ### Dimension
 `primer.addDimensionRequirement(int[] dimensions)`  
 ### Position
@@ -77,4 +77,15 @@ Must call addReservoirInput or addReservoirOutput first.
 `primer.addAreaRequirement(float xMin, float xMax, float yMin, float yMax, float zMin, float zMax)`  
 `primer.addYRequirement(float yMin, float yMax)`  
 `primer.setDistance(float distanceMin, float distanceMax)`  
+`primer.setAnchor(AnchorType anchor)`  
 Must call addPositionRequirement, addAreaRequirement or addYRequirement first.  
+See AnchorType below.
+### Anchor
+`primer.addAnchor(String identifier, int time)`  
+
+***
+### AnchorType
+`mods.modulardiversity.AnchorType.getWorldSpawn()`  
+`mods.modulardiversity.AnchorType.getOffset(double x,double y,double z)`  
+`mods.modulardiversity.AnchorType.getAnchor(String identifier)`  
+AnchorTypes can modify the zero point of positional components.  
