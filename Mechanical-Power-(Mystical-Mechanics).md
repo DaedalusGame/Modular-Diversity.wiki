@@ -12,7 +12,8 @@
 {
     "type": "mysticalmechanics",
     "io-type": "output",
-    "level": 10
+    "level": 10,
+    "time": 20
 }
 ```
 ## Parameters
@@ -24,5 +25,7 @@
   +infinity if not provided
 * ### level : double
   How much mechanical power is produced
+* ### time : int
+  How long mechanical power is produced
 ## Notes
 * Needs mystical mechanics hatch
