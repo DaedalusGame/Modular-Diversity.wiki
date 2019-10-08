@@ -59,7 +59,7 @@ Must call addReservoirInput or addReservoirOutput first.
 `primer.addMekanismHeatOutput(float temperature, float temperatureMin, double temperatureMax)`  
 ### Mystical Mechanics Power
 `primer.addMysticalMechanicsInput(double min, double max)`  
-`primer.addMysticalMechanicsOutput(double level)`  
+`primer.addMysticalMechanicsOutput(double level, double time)`  
 ### Time
 `primer.addLocalTimeRequirement(long mod, long min, long max) `  
 `primer.addGlobalTimeRequirement(long mod, long min, long max)`  
