@@ -125,3 +125,17 @@ Add an input/output condition to your [machine recipe](https://github.com/HellFi
 type must be "weather"  
 io-type must be "input"  
 weather must be 0, 1, or 2. The number represents what weather must be currently happening in the minecraft world for the crafting recipe to take place. 0 is clear skies, 1 is raining, and 2 is a thunderstorm. It should be noted that during the transition in the world from clear skies (0) to thunderstorm (2), raining (1) occurs for a few seconds.
+
+# How to use Dimension Detector
+Make it a part of the machine definition.
+Add an input/output condition to your [machine recipe](https://github.com/HellFirePvP/ModularMachinery/wiki/4.-Custom-Machines:-Machine-Recipes):
+```
+{
+    "type": "dimension",
+    "io-type": "input",
+    "dimension": [0, -1, 1]
+}
+``` 
+type must be "dimension"
+io-type must be "input"
+weather must be any dimension ID (0) Overworld, (1) The End, (-1) The Nether At the moment, only numeric values are possible.
