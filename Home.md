@@ -138,4 +138,4 @@ Add an input/output condition to your [machine recipe](https://github.com/HellFi
 ``` 
 type must be "dimension"
 io-type must be "input"
-dimension must be any dimension ID (0) Overworld, (1) The End, (-1) The Nether At the moment, only numeric values are possible.
+dimension must be any dimension ID (0) Overworld, (1) The End, (-1). The Nether At the moment, only numeric values are possible.
